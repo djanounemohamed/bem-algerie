@@ -1,0 +1,131 @@
+{
+  "year": 2009,
+  "certificate": "BEM",
+  "country": "Algeria",
+  "source": {
+    "name": "Eddirasa",
+    "archive": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/"
+  },
+  "exams": [
+    {
+      "year": 2009,
+      "subject": "arabic",
+      "title": "موضوع شهادة التعليم المتوسط 2009",
+      "exam": "exams/2009/arabic/exam.pdf",
+      "correction": "corrections/2009/arabic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/arabic/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/arabic/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2009,
+      "subject": "mathematics",
+      "title": "موضوع شهادة التعليم المتوسط 2009",
+      "exam": "exams/2009/mathematics/exam.pdf",
+      "correction": "corrections/2009/mathematics/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/mathematics/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/mathematics/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2009,
+      "subject": "french",
+      "title": "موضوع شهادة التعليم المتوسط 2009",
+      "exam": "exams/2009/french/exam.pdf",
+      "correction": "corrections/2009/french/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/french/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/french/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2009,
+      "subject": "english",
+      "title": "موضوع شهادة التعليم المتوسط 2009",
+      "exam": "exams/2009/english/exam.pdf",
+      "correction": "corrections/2009/english/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/english/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/english/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2009,
+      "subject": "physics",
+      "title": "موضوع شهادة التعليم المتوسط 2009",
+      "exam": "exams/2009/physics/exam.pdf",
+      "correction": "corrections/2009/physics/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/physics/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/physics/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2009,
+      "subject": "science",
+      "title": "موضوع شهادة التعليم المتوسط 2009",
+      "exam": "exams/2009/science/exam.pdf",
+      "correction": "corrections/2009/science/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/sciences/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/sciences/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2009,
+      "subject": "history-geography",
+      "title": "موضوع شهادة التعليم المتوسط 2009",
+      "exam": "exams/2009/history-geography/exam.pdf",
+      "correction": "corrections/2009/history-geography/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/history-geography/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/history-geography/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2009,
+      "subject": "islamic",
+      "title": "موضوع شهادة التعليم المتوسط 2009",
+      "exam": "exams/2009/islamic/exam.pdf",
+      "correction": "corrections/2009/islamic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/islamic/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/islamic/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2009,
+      "subject": "civic",
+      "title": "موضوع شهادة التعليم المتوسط 2009",
+      "exam": "exams/2009/civic/exam.pdf",
+      "correction": "corrections/2009/civic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/civic/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/civic/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2009,
+      "subject": "tamazight",
+      "title": "موضوع شهادة التعليم المتوسط 2009",
+      "exam": "exams/2009/tamazight/exam.pdf",
+      "correction": "corrections/2009/tamazight/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/tamazight/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2009/tamazight/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    }
+  ]
+}

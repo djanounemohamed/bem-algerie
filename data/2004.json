@@ -1,0 +1,131 @@
+{
+  "year": 2004,
+  "certificate": "BEM",
+  "country": "Algeria",
+  "source": {
+    "name": "Eddirasa",
+    "archive": "https://eddirasa.com/bem-2004/"
+  },
+  "exams": [
+    {
+      "year": 2004,
+      "subject": "arabic",
+      "title": "موضوع شهادة التعليم المتوسط 2004",
+      "exam": "exams/2004/arabic/exam.pdf",
+      "correction": "corrections/2004/arabic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2004,
+      "subject": "mathematics",
+      "title": "موضوع شهادة التعليم المتوسط 2004",
+      "exam": "exams/2004/mathematics/exam.pdf",
+      "correction": "corrections/2004/mathematics/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2004,
+      "subject": "french",
+      "title": "موضوع شهادة التعليم المتوسط 2004",
+      "exam": "exams/2004/french/exam.pdf",
+      "correction": "corrections/2004/french/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2004,
+      "subject": "english",
+      "title": "موضوع شهادة التعليم المتوسط 2004",
+      "exam": "exams/2004/english/exam.pdf",
+      "correction": "corrections/2004/english/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2004,
+      "subject": "physics",
+      "title": "موضوع شهادة التعليم المتوسط 2004",
+      "exam": "exams/2004/physics/exam.pdf",
+      "correction": "corrections/2004/physics/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2004,
+      "subject": "science",
+      "title": "موضوع شهادة التعليم المتوسط 2004",
+      "exam": "exams/2004/science/exam.pdf",
+      "correction": "corrections/2004/science/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2004,
+      "subject": "history-geography",
+      "title": "موضوع شهادة التعليم المتوسط 2004",
+      "exam": "exams/2004/history-geography/exam.pdf",
+      "correction": "corrections/2004/history-geography/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2004,
+      "subject": "islamic",
+      "title": "موضوع شهادة التعليم المتوسط 2004",
+      "exam": "exams/2004/islamic/exam.pdf",
+      "correction": "corrections/2004/islamic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2004,
+      "subject": "civic",
+      "title": "موضوع شهادة التعليم المتوسط 2004",
+      "exam": "exams/2004/civic/exam.pdf",
+      "correction": "corrections/2004/civic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2004,
+      "subject": "tamazight",
+      "title": "موضوع شهادة التعليم المتوسط 2004",
+      "exam": "exams/2004/tamazight/exam.pdf",
+      "correction": "corrections/2004/tamazight/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2004.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    }
+  ]
+}

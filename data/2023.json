@@ -1,0 +1,131 @@
+{
+  "year": 2023,
+  "certificate": "BEM",
+  "country": "Algeria",
+  "source": {
+    "name": "Eddirasa",
+    "archive": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/"
+  },
+  "exams": [
+    {
+      "year": 2023,
+      "subject": "arabic",
+      "title": "موضوع شهادة التعليم المتوسط 2023",
+      "exam": "exams/2023/arabic/exam.pdf",
+      "correction": "corrections/2023/arabic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/arabic/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/arabic/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2023,
+      "subject": "mathematics",
+      "title": "موضوع شهادة التعليم المتوسط 2023",
+      "exam": "exams/2023/mathematics/exam.pdf",
+      "correction": "corrections/2023/mathematics/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/mathematics/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/mathematics/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2023,
+      "subject": "french",
+      "title": "موضوع شهادة التعليم المتوسط 2023",
+      "exam": "exams/2023/french/exam.pdf",
+      "correction": "corrections/2023/french/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/french/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/french/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2023,
+      "subject": "english",
+      "title": "موضوع شهادة التعليم المتوسط 2023",
+      "exam": "exams/2023/english/exam.pdf",
+      "correction": "corrections/2023/english/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/english/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/english/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2023,
+      "subject": "physics",
+      "title": "موضوع شهادة التعليم المتوسط 2023",
+      "exam": "exams/2023/physics/exam.pdf",
+      "correction": "corrections/2023/physics/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/physics/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/physics/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2023,
+      "subject": "science",
+      "title": "موضوع شهادة التعليم المتوسط 2023",
+      "exam": "exams/2023/science/exam.pdf",
+      "correction": "corrections/2023/science/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/sciences/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/sciences/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2023,
+      "subject": "history-geography",
+      "title": "موضوع شهادة التعليم المتوسط 2023",
+      "exam": "exams/2023/history-geography/exam.pdf",
+      "correction": "corrections/2023/history-geography/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/history-geography/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/history-geography/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2023,
+      "subject": "islamic",
+      "title": "موضوع شهادة التعليم المتوسط 2023",
+      "exam": "exams/2023/islamic/exam.pdf",
+      "correction": "corrections/2023/islamic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/islamic/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/islamic/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2023,
+      "subject": "civic",
+      "title": "موضوع شهادة التعليم المتوسط 2023",
+      "exam": "exams/2023/civic/exam.pdf",
+      "correction": "corrections/2023/civic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/civic/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/civic/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2023,
+      "subject": "tamazight",
+      "title": "موضوع شهادة التعليم المتوسط 2023",
+      "exam": "exams/2023/tamazight/exam.pdf",
+      "correction": "corrections/2023/tamazight/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/tamazight/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2023/tamazight/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    }
+  ]
+}

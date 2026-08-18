@@ -1,0 +1,42 @@
+[
+  {
+    "code": "arabic",
+    "name": "اللغة العربية"
+  },
+  {
+    "code": "mathematics",
+    "name": "الرياضيات"
+  },
+  {
+    "code": "french",
+    "name": "اللغة الفرنسية"
+  },
+  {
+    "code": "english",
+    "name": "اللغة الإنجليزية"
+  },
+  {
+    "code": "physics",
+    "name": "العلوم الفيزيائية والتكنولوجيا"
+  },
+  {
+    "code": "science",
+    "name": "علوم الطبيعة والحياة"
+  },
+  {
+    "code": "history-geography",
+    "name": "التاريخ والجغرافيا"
+  },
+  {
+    "code": "islamic",
+    "name": "التربية الإسلامية"
+  },
+  {
+    "code": "civic",
+    "name": "التربية المدنية"
+  },
+  {
+    "code": "tamazight",
+    "name": "اللغة الأمازيغية"
+  }
+]

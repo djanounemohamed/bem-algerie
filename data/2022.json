@@ -1,0 +1,131 @@
+{
+  "year": 2022,
+  "certificate": "BEM",
+  "country": "Algeria",
+  "source": {
+    "name": "Eddirasa",
+    "archive": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/"
+  },
+  "exams": [
+    {
+      "year": 2022,
+      "subject": "arabic",
+      "title": "موضوع شهادة التعليم المتوسط 2022",
+      "exam": "exams/2022/arabic/exam.pdf",
+      "correction": "corrections/2022/arabic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/arabic/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/arabic/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2022,
+      "subject": "mathematics",
+      "title": "موضوع شهادة التعليم المتوسط 2022",
+      "exam": "exams/2022/mathematics/exam.pdf",
+      "correction": "corrections/2022/mathematics/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/mathematics/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/mathematics/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2022,
+      "subject": "french",
+      "title": "موضوع شهادة التعليم المتوسط 2022",
+      "exam": "exams/2022/french/exam.pdf",
+      "correction": "corrections/2022/french/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/french/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/french/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2022,
+      "subject": "english",
+      "title": "موضوع شهادة التعليم المتوسط 2022",
+      "exam": "exams/2022/english/exam.pdf",
+      "correction": "corrections/2022/english/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/english/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/english/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2022,
+      "subject": "physics",
+      "title": "موضوع شهادة التعليم المتوسط 2022",
+      "exam": "exams/2022/physics/exam.pdf",
+      "correction": "corrections/2022/physics/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/physics/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/physics/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2022,
+      "subject": "science",
+      "title": "موضوع شهادة التعليم المتوسط 2022",
+      "exam": "exams/2022/science/exam.pdf",
+      "correction": "corrections/2022/science/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/sciences/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/sciences/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2022,
+      "subject": "history-geography",
+      "title": "موضوع شهادة التعليم المتوسط 2022",
+      "exam": "exams/2022/history-geography/exam.pdf",
+      "correction": "corrections/2022/history-geography/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/history-geography/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/history-geography/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2022,
+      "subject": "islamic",
+      "title": "موضوع شهادة التعليم المتوسط 2022",
+      "exam": "exams/2022/islamic/exam.pdf",
+      "correction": "corrections/2022/islamic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/islamic/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/islamic/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2022,
+      "subject": "civic",
+      "title": "موضوع شهادة التعليم المتوسط 2022",
+      "exam": "exams/2022/civic/exam.pdf",
+      "correction": "corrections/2022/civic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/civic/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/civic/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2022,
+      "subject": "tamazight",
+      "title": "موضوع شهادة التعليم المتوسط 2022",
+      "exam": "exams/2022/tamazight/exam.pdf",
+      "correction": "corrections/2022/tamazight/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/tamazight/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2022/tamazight/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    }
+  ]
+}

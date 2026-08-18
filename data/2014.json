@@ -1,0 +1,131 @@
+{
+  "year": 2014,
+  "certificate": "BEM",
+  "country": "Algeria",
+  "source": {
+    "name": "Eddirasa",
+    "archive": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/"
+  },
+  "exams": [
+    {
+      "year": 2014,
+      "subject": "arabic",
+      "title": "موضوع شهادة التعليم المتوسط 2014",
+      "exam": "exams/2014/arabic/exam.pdf",
+      "correction": "corrections/2014/arabic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/arabic/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/arabic/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2014,
+      "subject": "mathematics",
+      "title": "موضوع شهادة التعليم المتوسط 2014",
+      "exam": "exams/2014/mathematics/exam.pdf",
+      "correction": "corrections/2014/mathematics/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/mathematics/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/mathematics/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2014,
+      "subject": "french",
+      "title": "موضوع شهادة التعليم المتوسط 2014",
+      "exam": "exams/2014/french/exam.pdf",
+      "correction": "corrections/2014/french/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/french/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/french/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2014,
+      "subject": "english",
+      "title": "موضوع شهادة التعليم المتوسط 2014",
+      "exam": "exams/2014/english/exam.pdf",
+      "correction": "corrections/2014/english/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/english/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/english/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2014,
+      "subject": "physics",
+      "title": "موضوع شهادة التعليم المتوسط 2014",
+      "exam": "exams/2014/physics/exam.pdf",
+      "correction": "corrections/2014/physics/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/physics/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/physics/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2014,
+      "subject": "science",
+      "title": "موضوع شهادة التعليم المتوسط 2014",
+      "exam": "exams/2014/science/exam.pdf",
+      "correction": "corrections/2014/science/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/sciences/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/sciences/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2014,
+      "subject": "history-geography",
+      "title": "موضوع شهادة التعليم المتوسط 2014",
+      "exam": "exams/2014/history-geography/exam.pdf",
+      "correction": "corrections/2014/history-geography/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/history-geography/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/history-geography/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2014,
+      "subject": "islamic",
+      "title": "موضوع شهادة التعليم المتوسط 2014",
+      "exam": "exams/2014/islamic/exam.pdf",
+      "correction": "corrections/2014/islamic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/islamic/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/islamic/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2014,
+      "subject": "civic",
+      "title": "موضوع شهادة التعليم المتوسط 2014",
+      "exam": "exams/2014/civic/exam.pdf",
+      "correction": "corrections/2014/civic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/civic/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/civic/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2014,
+      "subject": "tamazight",
+      "title": "موضوع شهادة التعليم المتوسط 2014",
+      "exam": "exams/2014/tamazight/exam.pdf",
+      "correction": "corrections/2014/tamazight/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/tamazight/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2014/tamazight/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    }
+  ]
+}

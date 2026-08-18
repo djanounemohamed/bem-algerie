@@ -1,0 +1,131 @@
+{
+  "year": 2024,
+  "certificate": "BEM",
+  "country": "Algeria",
+  "source": {
+    "name": "Eddirasa",
+    "archive": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/"
+  },
+  "exams": [
+    {
+      "year": 2024,
+      "subject": "arabic",
+      "title": "موضوع شهادة التعليم المتوسط 2024",
+      "exam": "exams/2024/arabic/exam.pdf",
+      "correction": "corrections/2024/arabic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/arabic/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/arabic/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2024,
+      "subject": "mathematics",
+      "title": "موضوع شهادة التعليم المتوسط 2024",
+      "exam": "exams/2024/mathematics/exam.pdf",
+      "correction": "corrections/2024/mathematics/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/mathematics/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/mathematics/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2024,
+      "subject": "french",
+      "title": "موضوع شهادة التعليم المتوسط 2024",
+      "exam": "exams/2024/french/exam.pdf",
+      "correction": "corrections/2024/french/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/french/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/french/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2024,
+      "subject": "english",
+      "title": "موضوع شهادة التعليم المتوسط 2024",
+      "exam": "exams/2024/english/exam.pdf",
+      "correction": "corrections/2024/english/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/english/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/english/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2024,
+      "subject": "physics",
+      "title": "موضوع شهادة التعليم المتوسط 2024",
+      "exam": "exams/2024/physics/exam.pdf",
+      "correction": "corrections/2024/physics/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/physics/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/physics/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2024,
+      "subject": "science",
+      "title": "موضوع شهادة التعليم المتوسط 2024",
+      "exam": "exams/2024/science/exam.pdf",
+      "correction": "corrections/2024/science/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/sciences/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/sciences/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2024,
+      "subject": "history-geography",
+      "title": "موضوع شهادة التعليم المتوسط 2024",
+      "exam": "exams/2024/history-geography/exam.pdf",
+      "correction": "corrections/2024/history-geography/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/history-geography/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/history-geography/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2024,
+      "subject": "islamic",
+      "title": "موضوع شهادة التعليم المتوسط 2024",
+      "exam": "exams/2024/islamic/exam.pdf",
+      "correction": "corrections/2024/islamic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/islamic/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/islamic/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2024,
+      "subject": "civic",
+      "title": "موضوع شهادة التعليم المتوسط 2024",
+      "exam": "exams/2024/civic/exam.pdf",
+      "correction": "corrections/2024/civic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/civic/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/civic/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    },
+    {
+      "year": 2024,
+      "subject": "tamazight",
+      "title": "موضوع شهادة التعليم المتوسط 2024",
+      "exam": "exams/2024/tamazight/exam.pdf",
+      "correction": "corrections/2024/tamazight/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/tamazight/",
+      "source_correction": "https://eddirasa.com/ens-cm/4am/bem-solutions/bem-2024/tamazight/",
+      "source_mode": "subject-page",
+      "source_note": "صفحة المادة في الأرشيف تحتوي الموضوع والتصحيح."
+    }
+  ]
+}

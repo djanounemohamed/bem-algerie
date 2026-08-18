@@ -1,0 +1,131 @@
+{
+  "year": 2006,
+  "certificate": "BEM",
+  "country": "Algeria",
+  "source": {
+    "name": "Eddirasa",
+    "archive": "https://eddirasa.com/bem-2006/"
+  },
+  "exams": [
+    {
+      "year": 2006,
+      "subject": "arabic",
+      "title": "موضوع شهادة التعليم المتوسط 2006",
+      "exam": "exams/2006/arabic/exam.pdf",
+      "correction": "corrections/2006/arabic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2006,
+      "subject": "mathematics",
+      "title": "موضوع شهادة التعليم المتوسط 2006",
+      "exam": "exams/2006/mathematics/exam.pdf",
+      "correction": "corrections/2006/mathematics/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2006,
+      "subject": "french",
+      "title": "موضوع شهادة التعليم المتوسط 2006",
+      "exam": "exams/2006/french/exam.pdf",
+      "correction": "corrections/2006/french/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2006,
+      "subject": "english",
+      "title": "موضوع شهادة التعليم المتوسط 2006",
+      "exam": "exams/2006/english/exam.pdf",
+      "correction": "corrections/2006/english/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2006,
+      "subject": "physics",
+      "title": "موضوع شهادة التعليم المتوسط 2006",
+      "exam": "exams/2006/physics/exam.pdf",
+      "correction": "corrections/2006/physics/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2006,
+      "subject": "science",
+      "title": "موضوع شهادة التعليم المتوسط 2006",
+      "exam": "exams/2006/science/exam.pdf",
+      "correction": "corrections/2006/science/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2006,
+      "subject": "history-geography",
+      "title": "موضوع شهادة التعليم المتوسط 2006",
+      "exam": "exams/2006/history-geography/exam.pdf",
+      "correction": "corrections/2006/history-geography/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2006,
+      "subject": "islamic",
+      "title": "موضوع شهادة التعليم المتوسط 2006",
+      "exam": "exams/2006/islamic/exam.pdf",
+      "correction": "corrections/2006/islamic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2006,
+      "subject": "civic",
+      "title": "موضوع شهادة التعليم المتوسط 2006",
+      "exam": "exams/2006/civic/exam.pdf",
+      "correction": "corrections/2006/civic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2006,
+      "subject": "tamazight",
+      "title": "موضوع شهادة التعليم المتوسط 2006",
+      "exam": "exams/2006/tamazight/exam.pdf",
+      "correction": "corrections/2006/tamazight/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2015/04/bem-2006.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    }
+  ]
+}

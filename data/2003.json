@@ -1,0 +1,131 @@
+{
+  "year": 2003,
+  "certificate": "BEM",
+  "country": "Algeria",
+  "source": {
+    "name": "Eddirasa",
+    "archive": "https://eddirasa.com/bem-2003/"
+  },
+  "exams": [
+    {
+      "year": 2003,
+      "subject": "arabic",
+      "title": "موضوع شهادة التعليم المتوسط 2003",
+      "exam": "exams/2003/arabic/exam.pdf",
+      "correction": "corrections/2003/arabic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2003,
+      "subject": "mathematics",
+      "title": "موضوع شهادة التعليم المتوسط 2003",
+      "exam": "exams/2003/mathematics/exam.pdf",
+      "correction": "corrections/2003/mathematics/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2003,
+      "subject": "french",
+      "title": "موضوع شهادة التعليم المتوسط 2003",
+      "exam": "exams/2003/french/exam.pdf",
+      "correction": "corrections/2003/french/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2003,
+      "subject": "english",
+      "title": "موضوع شهادة التعليم المتوسط 2003",
+      "exam": "exams/2003/english/exam.pdf",
+      "correction": "corrections/2003/english/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2003,
+      "subject": "physics",
+      "title": "موضوع شهادة التعليم المتوسط 2003",
+      "exam": "exams/2003/physics/exam.pdf",
+      "correction": "corrections/2003/physics/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2003,
+      "subject": "science",
+      "title": "موضوع شهادة التعليم المتوسط 2003",
+      "exam": "exams/2003/science/exam.pdf",
+      "correction": "corrections/2003/science/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2003,
+      "subject": "history-geography",
+      "title": "موضوع شهادة التعليم المتوسط 2003",
+      "exam": "exams/2003/history-geography/exam.pdf",
+      "correction": "corrections/2003/history-geography/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2003,
+      "subject": "islamic",
+      "title": "موضوع شهادة التعليم المتوسط 2003",
+      "exam": "exams/2003/islamic/exam.pdf",
+      "correction": "corrections/2003/islamic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2003,
+      "subject": "civic",
+      "title": "موضوع شهادة التعليم المتوسط 2003",
+      "exam": "exams/2003/civic/exam.pdf",
+      "correction": "corrections/2003/civic/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    },
+    {
+      "year": 2003,
+      "subject": "tamazight",
+      "title": "موضوع شهادة التعليم المتوسط 2003",
+      "exam": "exams/2003/tamazight/exam.pdf",
+      "correction": "corrections/2003/tamazight/correction.pdf",
+      "source_name": "Eddirasa",
+      "source_exam": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_correction": "https://eddirasa.com/wp-content/uploads/2016/03/bem-2003.pdf",
+      "source_mode": "combined-year-pdf",
+      "source_note": "ملف تاريخي مجمع للسنة؛ قد يضم عدة مواد وحلول في ملف واحد."
+    }
+  ]
+}
